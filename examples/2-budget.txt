@@ -1,0 +1,25 @@
+Spring Show Budget Check
+Duration: 41:05 • Participants: Priya D., Sam O., Sam L., Tomas R.
+
+Overview
+The group went over costs. The ticket price goes up to cover the lighting repair. The show dates are still open.
+
+Key Discussion Points
+• The lighting repair costs more than planned.
+• The van is needed for one weekend.
+
+Action Items
+• Tomas R. — Update the budget sheet (Feb 16)
+• Sam — Book the van
+• Sam O. — Order the lighting parts
+
+Decisions
+Decisions Made
+• Raise the ticket price from $12 to $15
+Owner: Tomas R. • Confidence: High
+Context: The extra money covers the lighting repair.
+
+Decisions Needed
+• Choose the show dates
+Owner: Priya D. • Confidence: Medium • Due: Feb 16
+Context: The hall is holding both weekends until then.

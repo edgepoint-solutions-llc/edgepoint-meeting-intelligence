@@ -1,0 +1,15 @@
+{
+  "name": "edgepoint-meeting-intelligence",
+  "displayName": "Edgepoint Meeting Intelligence",
+  "version": "1.0.0",
+  "description": "Turn meeting notes you paste into a decision log, action items by owner and date, prep for the next meeting, and a recap to send. From the makers of Meeting Intelligence for iPhone, iPad and Mac. Works with summaries copied from the app, or any meeting notes.",
+  "author": {
+    "name": "Edgepoint Solutions LLC",
+    "email": "support@edgepointsolutions.co"
+  },
+  "homepage": "https://edgepointsolutions.co/support/plugin/",
+  "repository": "https://github.com/edgepoint-solutions-llc/edgepoint-meeting-intelligence",
+  "license": "MIT",
+  "keywords": ["meetings", "meeting-notes", "decision-log", "action-items", "meeting-prep", "recap"],
+  "logo": "assets/icon.png"
+}
